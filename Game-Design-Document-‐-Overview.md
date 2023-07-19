@@ -1,6 +1,3 @@
-Game Design Document
--------------------
-
 Title: Night City Ninjitsu
 
 Overview:
